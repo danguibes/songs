@@ -70,3 +70,10 @@ As candidatas a defeito, todas **supostas** até aparecerem:
    letra nem tradução, nem "só para teste".
 5. **A letra vem sem filtro.** Palavrão e tema adulto aparecem como estão na
    música. Quem filtra é quem monta o catálogo.
+6. **Anúncio no meio da música.** A primeira versão usava
+   `youtube-nocookie.com`, que não lê o login do YouTube, então o Premium do
+   Danilo não tirava os anúncios. Trocado em 07/12/2026 para `youtube.com`.
+   **Não foi medido** que o anúncio some: depende de o navegador estar logado
+   numa conta com Premium e de ele entregar o cookie do YouTube a uma página
+   de outro site, o que o Safari costuma barrar. O preço da troca é que o que
+   se ouve aqui passa a entrar no histórico da conta logada.

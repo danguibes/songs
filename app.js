@@ -713,7 +713,6 @@ async function telaTocar(id, nivel) {
       if (jogo !== j) return;
       j.player = new window.YT.Player('player', {
         videoId: id,
-        host: 'https://www.youtube-nocookie.com',
         width: '100%',
         height: '100%',
         playerVars: { playsinline: 1, rel: 0, iv_load_policy: 3, cc_load_policy: 0, origin: location.origin },

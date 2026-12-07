@@ -34,7 +34,7 @@ cobrança nem servidor. Criada em 07/12/2026.
 
 | peça | fonte | observação |
 |---|---|---|
-| vídeo | YouTube IFrame API, em `youtube-nocookie.com` | o id do vídeo é o id da música |
+| vídeo | YouTube IFrame API, em `youtube.com` | o id do vídeo é o id da música. **Não** use `youtube-nocookie.com`: ele ignora o login, e o Premium da família deixa de tirar os anúncios |
 | letra com tempo | `lrclib.net/api` | casada com o vídeo pela **duração** |
 | tradução | `translate.googleapis.com` (cliente `gtx`), reserva MyMemory | não é API oficial; fica em cache no aparelho |
 
