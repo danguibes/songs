@@ -73,7 +73,15 @@ As candidatas a defeito, todas **supostas** até aparecerem:
 6. **Anúncio no meio da música.** A primeira versão usava
    `youtube-nocookie.com`, que não lê o login do YouTube, então o Premium do
    Danilo não tirava os anúncios. Trocado em 07/12/2026 para `youtube.com`.
-   **Não foi medido** que o anúncio some: depende de o navegador estar logado
-   numa conta com Premium e de ele entregar o cookie do YouTube a uma página
-   de outro site, o que o Safari costuma barrar. O preço da troca é que o que
-   se ouve aqui passa a entrar no histórico da conta logada.
+   **Medido no mesmo dia, no Chrome do computador:** só a troca não bastou. O
+   Chrome estava bloqueando cookies de terceiros (o olho riscado na barra de
+   endereço), e o player embutido não via o login. Liberando os cookies para
+   este site, o anúncio sumiu. Então são três condições juntas: player em
+   `youtube.com`, navegador logado numa conta com Premium, e cookies de
+   terceiros liberados para o site. **Não medido** em celular nem no Safari.
+   O preço da troca é que o que se ouve aqui passa a entrar no histórico da
+   conta logada.
+
+   Uma armadilha de medição: abrir `youtube.com/embed/<id>` direto na barra de
+   endereço dá "Erro 153" para qualquer pessoa, porque o player recusa rodar
+   sem uma página em volta. Não serve de teste de conta.

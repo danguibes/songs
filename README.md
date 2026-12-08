@@ -44,6 +44,14 @@ Conferido em 07/12/2026, no navegador, com o servidor local:
   e letra e pode precisar do ajuste de tempo (em Ajustes).
 - **Celular de verdade.** O teste foi em tela emulada, sem teclado virtual.
 
+## Anúncios
+
+O vídeo é do YouTube, e os anúncios também. Quem tem YouTube Premium não vê
+anúncio aqui se, no mesmo navegador, estiver logado no YouTube com a conta do
+Premium e os cookies de terceiros estiverem liberados para este site. No Chrome
+do computador, é o ícone de olho na barra de endereço. Conferido só no Chrome
+do computador.
+
 ## Letras
 
 Este repositório não contém letra nem tradução de música nenhuma. A letra vem
